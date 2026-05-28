@@ -131,3 +131,10 @@ This resolves the group's net debts in the absolute **minimum mathematical trans
 The AI Insights engine groups user transaction history by month to find the net monthly savings:
 $$y = mx + c$$
 Where $x$ represents chronological monthly increments and $y$ represents accumulated savings. The engine computes the slope $m$ (savings velocity) and intercept $c$, letting us project future balances in 30, 60, and 90 days, warning the user if their velocity is slower than needed to meet active savings goals!
+
+👤 Author
+NEHA JOSHI
+
+GitHub:https://github.com/Neha-Joshi05/smart-expense-tracker.git
+
+LinkedIn: https://www.linkedin.com/in/neha-joshi-0851a2322?utm_source=share_via&utm_content=profile&utm_medium=member_android
